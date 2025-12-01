@@ -1,0 +1,7 @@
+# znicze.yaml (POPRAWIONY)
+train: C:/Users/coman/PycharmProjects/PythonProject9/projekt-znicze/data/train/images
+val: C:/Users/coman/PycharmProjects/PythonProject9/projekt-znicze/data/val/images
+test: C:/Users/coman/PycharmProjects/PythonProject9/projekt-znicze/data/test/images
+
+nc: 1
+names: ['znicz']
